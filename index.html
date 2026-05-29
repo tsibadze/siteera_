@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SiteEra | ვებსაიტების შექმნა</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <a class="brand" href="#home">
+                <img src="./logo.jpg" class="logo-img">
+            </a>
+            <div>
+                <h3>SiteEra</h3>
+                <span data-ka="ვებსაიტების შექმნა" data-en="Website Design">ვებსაიტების შექმნა</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button onclick="changeLang('ka')">KA</button>
+            <button onclick="changeLang('en')">EN</button>
+            <button onclick="toggleTheme()">◐</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="bg-img"></div>
+
+        <div class="hero-text">
+            <p class="mini">SiteEra Studio</p>
+            <h1 data-ka="ყველა დიდ ბიზნესს ოდესღაც პირველი ვებსაიტი ჰქონდა."
+                data-en="Every big business once had its first website.">
+                ყველა დიდ ბიზნესს ოდესღაც პირველი ვებსაიტი ჰქონდა.
+            </h1>
+
+            <p data-ka="შექმენი შენი ბიზნესის ციფრული სივრცე — დახვეწილი, მარტივი და მობილურზე მორგებული."
+                data-en="Create a digital space for your business — elegant, simple and mobile-friendly.">
+                შექმენი შენი ბიზნესის ციფრული სივრცე — დახვეწილი, მარტივი და მობილურზე მორგებული.
+            </p>
+
+            <button onclick="goToOrder()" class="main-btn" data-ka="საიტის შეკვეთა" data-en="Order Website">
+                საიტის შეკვეთა
+            </button>
+        </div>
+
+        <div class="shape-img one"></div>
+        <div class="shape-img two"></div>
+    </section>
+
+    <section class="section split">
+        <div>
+            <p class="mini">About</p>
+            <h2 data-ka="საიტი, რომელიც თქვენს ბიზნესს სხვანაირად წარმოაჩენს."
+                data-en="A website that presents your business differently.">
+                საიტი, რომელიც თქვენს ბიზნესს სხვანაირად წარმოაჩენს.
+            </h2>
+            <p data-ka="SiteEra ქმნის ესთეტიკურ, მარტივ და პროფესიონალურ ვებსაიტებს, რომლებიც მორგებულია თქვენს ბრენდზე."
+                data-en="SiteEra creates aesthetic, simple and professional websites tailored to your brand.">
+                SiteEra ქმნის ესთეტიკურ, მარტივ და პროფესიონალურ ვებსაიტებს, რომლებიც მორგებულია თქვენს ბრენდზე.
+            </p>
+        </div>
+
+        <div class="arch-img"></div>
+    </section>
+
+    <section class="section clean">
+        <p class="mini center">Details</p>
+        <h2 data-ka="რა შედის საიტის შექმნაში?" data-en="What is included?">
+            რა შედის საიტის შექმნაში?
+        </h2>
+
+        <div class="line-list">
+            <div>
+                <h3 data-ka="მობილურზე მორგება" data-en="Mobile Friendly">მობილურზე მორგება</h3>
+                <p data-ka="საიტი ლამაზად გამოჩნდება ტელეფონზე, პლანშეტზე და კომპიუტერზე."
+                    data-en="The website will look beautiful on mobile, tablet and desktop.">
+                    საიტი ლამაზად გამოჩნდება ტელეფონზე, პლანშეტზე და კომპიუტერზე.
+                </p>
+            </div>
+
+            <div>
+                <h3 data-ka="დიზაინი თქვენი ესთეტიკით" data-en="Design by your aesthetic">დიზაინი თქვენი ესთეტიკით</h3>
+                <p data-ka="ფერები და სტილი ერგება თქვენს Instagram-ს, ბრენდს და სფეროს."
+                    data-en="Colors and style will match your Instagram, brand and business field.">
+                    ფერები და სტილი ერგება თქვენს Instagram-ს, ბრენდს და სფეროს.
+                </p>
+            </div>
+
+            <div>
+                <h3 data-ka="მარტივი კომუნიკაცია" data-en="Easy Communication">მარტივი კომუნიკაცია</h3>
+                <p data-ka="კლიენტი მარტივად იპოვის ინფორმაციას, ფასებს, მისამართს და კონტაქტს."
+                    data-en="Clients will easily find information, prices, location and contact.">
+                    კლიენტი მარტივად იპოვის ინფორმაციას, ფასებს, მისამართს და კონტაქტს.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section faq">
+        <p class="mini center">FAQ</p>
+        <h2 data-ka="ხშირად დასმული კითხვები" data-en="Frequently Asked Questions">
+            ხშირად დასმული კითხვები
+        </h2>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+            <h3 data-ka="რამდენ დღეში მზადდება საიტი?" data-en="How long does it take?">რამდენ დღეში მზადდება საიტი?
+            </h3>
+            <p data-ka="ინფორმაციული საიტი საშუალოდ 3-7 დღეში, ჯავშნითი 5-10 დღეში, ონლაინ მაღაზია 10-20 დღეში."
+                data-en="An informational website takes 3-7 days, booking website 5-10 days, online store 10-20 days.">
+                ინფორმაციული საიტი საშუალოდ 3-7 დღეში, ჯავშნითი 5-10 დღეში, ონლაინ მაღაზია 10-20 დღეში.
+            </p>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+            <h3 data-ka="ფასში შედის ჰოსტინგი და დომენი?" data-en="Is hosting and domain included?">ფასში შედის ჰოსტინგი
+                და დომენი?</h3>
+            <p data-ka="დომენი და ჰოსტინგი ფასში არ შედის, მაგრამ საჭიროების შემთხვევაში დაგეხმარებით შეძენასა და გამართვაში."
+                data-en="Domain and hosting are not included, but I can help you buy and set them up.">
+                დომენი და ჰოსტინგი ფასში არ შედის, მაგრამ საჭიროების შემთხვევაში დაგეხმარებით შეძენასა და გამართვაში.
+            </p>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+            <h3 data-ka="თუ ტექსტები ან ფოტოები არ მაქვს?" data-en="What if I don’t have texts or photos?">თუ ტექსტები
+                ან ფოტოები არ მაქვს?</h3>
+            <p data-ka="დაგეხმარებით ტექსტების დალაგებაში და სტრუქტურის შექმნაში."
+                data-en="I can help organize the text and website structure.">
+                დაგეხმარებით ტექსტების დალაგებაში და სტრუქტურის შექმნაში.
+            </p>
+        </div>
+    </section>
+
+    <section class="order" id="order">
+        <div class="order-photo"></div>
+
+        <div class="order-box">
+            <p class="mini">Order</p>
+            <h2 data-ka="შეავსეთ შეკვეთა" data-en="Fill Your Order">შეავსეთ შეკვეთა</h2>
+
+            <label data-ka="სახელი და გვარი" data-en="Full Name">სახელი და გვარი</label>
+            <input id="fullname" type="text" placeholder="მაგ: მარი ციბაძე">
+
+            <label data-ka="რა ბიზნესია?" data-en="Business Type">რა ბიზნესია?</label>
+            <input id="business" type="text" placeholder="მაგ: ყვავილების მაღაზია">
+
+            <label>Instagram</label>
+            <input id="instagram" type="text" placeholder="@username">
+
+            <label data-ka="ტელეფონის ნომერი" data-en="Phone Number">ტელეფონის ნომერი</label>
+            <input id="phone" type="text" placeholder="555 12 34 56">
+
+            <label data-ka="საიტის ტიპი" data-en="Website Type">საიტის ტიპი</label>
+            <select id="siteType" onchange="calculatePrice()">
+                <option value="250" data-ka="ინფორმაციული საიტი — 250₾-დან" data-en="Informational Website — from 250₾">
+                    ინფორმაციული საიტი — 250₾-დან</option>
+                <option value="420" data-ka="ჯავშნითი საიტი — 420₾-დან" data-en="Booking Website — from 420₾">ჯავშნითი
+                    საიტი — 420₾-დან</option>
+                <option value="650" data-ka="ონლაინ მაღაზია — 650₾-დან" data-en="Online Store — from 650₾">ონლაინ
+                    მაღაზია — 650₾-დან</option>
+            </select>
+
+            <label data-ka="ენის არჩევა საიტისთვის" data-en="Website Language">ენის არჩევა საიტისთვის</label>
+            <select id="websiteLang">
+                <option>ქართული</option>
+                <option>ინგლისური</option>
+                <option>ქართული + ინგლისური</option>
+            </select>
+
+            <label data-ka="დიზაინის სურვილი" data-en="Design Preference">დიზაინის სურვილი</label>
+            <textarea id="designText" placeholder="მაგ: კრემისფერი, ნაზი, მინიმალისტური..."></textarea>
+
+            <div class="price-box">
+                <span data-ka="სავარაუდო ფასი" data-en="Estimated Price">სავარაუდო ფასი</span>
+                <strong id="price">250₾-დან</strong>
+            </div>
+
+            <button onclick="sendOrder()" class="main-btn full" data-ka="შეკვეთის გაგზავნა" data-en="Send Order">
+                შეკვეთის გაგზავნა
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        <h2>SiteEra</h2>
+        <p data-ka="შენი ბიზნესის ციფრული დასაწყისი." data-en="The digital beginning of your business.">
+            შენი ბიზნესის ციფრული დასაწყისი.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
